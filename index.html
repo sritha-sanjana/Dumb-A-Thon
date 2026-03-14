@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scavenger Intel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Special+Elite&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SCAVENGER INTEL</h1>
+            <p class="subtitle">Secure Broadcast Terminal</p>
+        </header>
+
+        <main>
+            <div class="terminal-box">
+                <div class="scanline"></div>
+                <h2>Broadcast Intel</h2>
+                <form id="intelForm">
+                    <div class="input-group">
+                        <textarea id="queryInput" placeholder="Enter safe-zone query (or offer a poetic tribute to the yellow oracle) ..." required></textarea>
+                        <!-- Button has no text label, just an icon as requested -->
+                        <button type="submit" id="submitBtn" aria-label="Broadcast Intel">
+                            <i class="fa-solid fa-satellite-dish"></i>
+                        </button>
+                    </div>
+                </form>
+
+                <div id="loading" class="hidden">
+                    <div class="hourglass" id="hourglassAnim"></div>
+                    <p class="loading-text">Establishing Connection...</p>
+                </div>
+
+                <div id="resultBox" class="hidden">
+                    <p id="rant" class="rant-text"></p>
+                    <p id="coords" class="coords-text"></p>
+                </div>
+                
+                <div id="errorBox" class="hidden">
+                    <p id="errorText" class="error-text"></p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
